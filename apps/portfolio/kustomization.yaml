@@ -10,4 +10,4 @@ resources:
 images:
 - name: ghcr.io/notseekeru/portfolio-frontend
   newName: ghcr.io/notseekeru/portfolio-frontend
-  newTag: 206b4c117087efc02ed9afca182ae6dd5b246492
+  newTag: c32ad5d7eb10d21983df9faf3ca2cbac8d11250d
