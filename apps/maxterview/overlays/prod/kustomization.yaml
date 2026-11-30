@@ -6,9 +6,9 @@ resources:
 images:
 - name: ghcr.io/notseekeru/maxterview_backend
   newName: ghcr.io/notseekeru/maxterview_backend
-  newTag: 939bac7b4092850ee0d9cb31e29658b95857178e
+  newTag: b41c807b4ad6cc034082af6bb747bba094e22637
 - name: ghcr.io/notseekeru/maxterview_frontend
   newName: ghcr.io/notseekeru/maxterview_frontend
-  newTag: 939bac7b4092850ee0d9cb31e29658b95857178e
+  newTag: b41c807b4ad6cc034082af6bb747bba094e22637
 patches:
 - path: env.yaml
